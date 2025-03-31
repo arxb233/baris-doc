@@ -16,7 +16,7 @@ export default defineConfig({
   base: '/', //网站部署到根目录
 
   //启用深色模式
-  appearance:'dark',
+  appearance:true, //默认浅色模式
 
   //markdown配置
   markdown: {
